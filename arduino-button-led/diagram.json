@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "author": "Melvin Cabatuan",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0.6, "left": -48.6, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -103.2,
+      "left": 96.2,
+      "rotate": 180,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": 217.2,
+      "left": 176.6,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 100.8,
+      "left": 239.45,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "uno:2", "btn1:1.l", "blue", [ "h4.1", "v-76.8" ] ],
+    [ "uno:8", "r1:1", "green", [ "v-28.8", "h154" ] ],
+    [ "r1:2", "led1:A", "green", [ "v123.6", "h-67.2" ] ],
+    [ "led1:C", "uno:GND.2", "black", [] ],
+    [ "uno:GND.1", "btn1:2.r", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}

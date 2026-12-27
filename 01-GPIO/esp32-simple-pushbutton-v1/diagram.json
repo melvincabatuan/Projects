@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "author": "Melvin Cabatuan",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": -5, "left": 20, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -3.6,
+      "left": 205.8,
+      "attrs": { "color": "red", "flip": "1" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 71.15,
+      "left": 144,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 179,
+      "left": 182.4,
+      "attrs": { "color": "green", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "esp:18", "r1:1", "green", [] ],
+    [ "r1:2", "led1:A", "green", [] ],
+    [ "led1:C", "esp:GND.1", "black", [ "v105.6", "h-109.5" ] ],
+    [ "esp:4", "btn1:1.l", "blue", [] ],
+    [ "btn1:2.l", "esp:GND.2", "black", [ "h-182.4", "v-67" ] ],
+    [ "r1:1", "esp:D18", "green", [ "h0" ] ],
+    [ "esp:D4", "btn1:1.r", "green", [ "h0" ] ]
+  ],
+  "dependencies": {}
+}
