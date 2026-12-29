@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "author": "Melvin Cabatuan",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 4.7, "left": 14.2, "attrs": {} },
+    {
+      "type": "wokwi-7segment",
+      "id": "display",
+      "top": 43.38,
+      "left": 302.68,
+      "attrs": { "common": "cathode", "color": "red" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rA",
+      "top": -5.65,
+      "left": 220.8,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rB",
+      "top": -24.85,
+      "left": 220.8,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rC",
+      "top": 186.35,
+      "left": 220.8,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rD",
+      "top": 167.15,
+      "left": 220.8,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rE",
+      "top": 147.95,
+      "left": 220.8,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rF",
+      "top": 13.55,
+      "left": 220.8,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rG",
+      "top": 32.75,
+      "left": 220.8,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "up",
+      "top": 102.2,
+      "left": -105.6,
+      "attrs": { "color": "green", "label": "UP" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "down",
+      "top": 169.4,
+      "left": -105.6,
+      "attrs": { "color": "blue", "label": "DOWN" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "reset",
+      "top": 236.6,
+      "left": -105.6,
+      "attrs": { "color": "red", "label": "RESET" }
+    }
+  ],
+  "connections": [
+    [ "esp:23", "rA:1", "green", [] ],
+    [ "rA:2", "display:A", "green", [] ],
+    [ "esp:22", "rB:1", "green", [] ],
+    [ "rB:2", "display:B", "green", [] ],
+    [ "esp:21", "rC:1", "green", [] ],
+    [ "rC:2", "display:C", "green", [] ],
+    [ "esp:19", "rD:1", "green", [] ],
+    [ "rD:2", "display:D", "green", [] ],
+    [ "esp:18", "rE:1", "green", [] ],
+    [ "rE:2", "display:E", "green", [] ],
+    [ "esp:5", "rF:1", "green", [] ],
+    [ "rF:2", "display:F", "green", [] ],
+    [ "esp:17", "rG:1", "green", [] ],
+    [ "rG:2", "display:G", "green", [] ],
+    [ "display:COM", "esp:GND.1", "black", [] ],
+    [ "esp:32", "up:1.l", "green", [] ],
+    [ "esp:33", "down:1.l", "green", [] ],
+    [ "esp:25", "reset:1.l", "green", [] ],
+    [ "rA:1", "esp:D23", "green", [ "h-67.2", "v24" ] ],
+    [ "rB:1", "esp:D22", "green", [ "h-57.6", "v53.2" ] ],
+    [ "rC:1", "esp:D21", "green", [ "h-57.6", "v-129.1" ] ],
+    [ "rD:1", "esp:D19", "green", [ "h-67.2", "v-100.6" ] ],
+    [ "rE:1", "esp:D18", "green", [ "h-76.8", "v-71.9" ] ],
+    [ "esp:D5", "rF:1", "green", [ "h71.5", "v-72.1" ] ],
+    [ "rG:1", "esp:TX2", "green", [ "h-19.2", "v67.3" ] ],
+    [ "up:1.l", "esp:D32", "green", [ "h-28.8", "v-28.7" ] ],
+    [ "down:1.l", "esp:D33", "blue", [ "h-38.4", "v-86.4" ] ],
+    [ "esp:D25", "reset:1.l", "red", [ "h-172.8", "v153.6" ] ],
+    [ "up:2.r", "esp:GND.2", "black", [ "h19.4", "v19.4", "h28.8" ] ],
+    [ "down:2.r", "esp:GND.2", "black", [ "h19.4", "v-38.1" ] ],
+    [ "reset:2.r", "esp:GND.2", "black", [ "h19.4", "v-105.3" ] ],
+    [ "esp:GND.1", "display:COM.1", "black", [ "h18.9", "v57.5", "h192" ] ]
+  ],
+  "dependencies": {}
+}
