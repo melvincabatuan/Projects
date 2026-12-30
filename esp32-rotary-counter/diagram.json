@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "author": "Melvin Cabatuan",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": -4.9, "left": 62.2, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "encoder", "top": 49.7, "left": -87.2, "attrs": {} }
+  ],
+  "connections": [
+    [ "encoder:CLK", "esp:18", "green", [] ],
+    [ "encoder:DT", "esp:19", "blue", [] ],
+    [ "encoder:SW", "esp:5", "yellow", [] ],
+    [ "encoder:GND", "esp:GND.2", "black", [ "h19.2", "v48.9" ] ],
+    [ "esp:3V3", "encoder:VCC", "red", [ "h28.5", "v57.6", "h-163.2", "v-125.2" ] ],
+    [ "esp:D18", "encoder:CLK", "blue", [ "h28.5", "v-115.2", "h-172.8" ] ],
+    [ "esp:D19", "encoder:DT", "yellow", [ "h38.1", "v-96.1", "h-163.2", "v95.9" ] ],
+    [ "encoder:SW", "esp:D5", "cyan", [ "h19.2", "v-95.9", "h134.4", "v105.6" ] ]
+  ],
+  "dependencies": {}
+}
