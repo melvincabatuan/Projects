@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "author": "Melvin Cabatuan",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 4.7, "left": 4.6, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "keyC",
+      "top": -118.6,
+      "left": -134.4,
+      "attrs": { "color": "green", "label": "C4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "keyD",
+      "top": -51.4,
+      "left": -134.4,
+      "attrs": { "color": "blue", "label": "D4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "keyE",
+      "top": 15.8,
+      "left": -134.4,
+      "attrs": { "color": "yellow", "label": "E4" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "keyG",
+      "top": 92.6,
+      "left": -134.4,
+      "attrs": { "color": "red", "label": "G4" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer",
+      "top": -112.8,
+      "left": 126.6,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "keyC:1.l", "esp:32", "green", [] ],
+    [ "keyD:1.l", "esp:33", "blue", [] ],
+    [ "keyE:1.l", "esp:25", "yellow", [] ],
+    [ "keyG:1.l", "esp:26", "red", [] ],
+    [ "buzzer:1", "esp:18", "purple", [] ],
+    [ "buzzer:1", "esp:GND.1", "black", [ "v172.9" ] ],
+    [ "esp:D18", "buzzer:2", "red", [ "h105.3", "h10" ] ],
+    [ "keyC:1.r", "esp:D32", "green", [ "h57.8", "v192.1" ] ],
+    [ "keyD:1.r", "esp:D33", "blue", [ "h48.2", "v115.2" ] ],
+    [ "keyE:1.r", "esp:D25", "yellow", [ "h29", "v48" ] ],
+    [ "keyG:1.r", "esp:D26", "red", [ "v0" ] ],
+    [ "keyC:2.l", "esp:GND.2", "black", [ "h-38.4", "v240.3" ] ],
+    [ "keyD:2.l", "esp:GND.2", "black", [ "h-38.4", "v173.1" ] ],
+    [ "keyE:2.l", "esp:GND.2", "black", [ "h-38.4", "v105.9" ] ],
+    [ "keyG:2.l", "esp:GND.2", "black", [ "h-38.4", "v29", "h182.4" ] ]
+  ],
+  "dependencies": {}
+}
